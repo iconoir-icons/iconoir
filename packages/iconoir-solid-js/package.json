@@ -28,16 +28,34 @@
   "sideEffects": false,
   "exports": {
     ".": {
-      "import": "./dist/esm/index.mjs",
-      "require": "./dist/index.js"
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/esm/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
     },
     "./regular": {
-      "import": "./dist/regular/esm/index.mjs",
-      "require": "./dist/regular/index.js"
+      "import": {
+        "types": "./dist/regular/index.d.ts",
+        "default": "./dist/regular/esm/index.mjs"
+      },
+      "require": {
+        "types": "./dist/regular/index.d.ts",
+        "default": "./dist/regular/index.js"
+      }
     },
     "./solid": {
-      "import": "./dist/solid/esm/index.mjs",
-      "require": "./dist/solid/index.js"
+      "import": {
+        "types": "./dist/solid/index.d.ts",
+        "default": "./dist/solid/esm/index.mjs"
+      },
+      "require": {
+        "types": "./dist/solid/index.d.ts",
+        "default": "./dist/solid/index.js"
+      }
     }
   },
   "main": "./dist/index.js",
