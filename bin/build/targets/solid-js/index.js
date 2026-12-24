@@ -107,6 +107,9 @@ export default async (ctx, target) => {
 
   await build(defineConfig(config));
 
+  // The build above emits the declarations of all entries, keep them
+  config.build.emptyOutDir = false;
+
   for (const variant of Object.keys(ctx.icons)) {
     config.build.outDir = path.join('dist', variant);
     config.build.lib.entry = path.join('src', variant, 'index.ts');
